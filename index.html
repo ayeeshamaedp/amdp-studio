@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Ayeesha Mae Panotolan — Marketing &amp; Creative Director</title>
+  <meta name="description" content="Ayeesha Mae Panotolan — marketing & creative director working across brand, social, web and video. Based in Quezon City, Philippines." />
+  <meta property="og:title" content="Ayeesha Mae Panotolan — Portfolio" />
+  <meta property="og:description" content="Brand, social, web and video — selected work." />
+  <meta property="og:image" content="assets/adesso-cover.webp" />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="preconnect" href="https://api.fontshare.com" />
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css?v=1" />
+</head>
+<body>
+  <div class="loader" id="loader" aria-hidden="true"><span class="mark">amdp<i>®</i></span></div>
+
+  <!-- background grid -->
+  <div class="grid-bg" aria-hidden="true"><i></i><i></i><i></i></div>
+
+  <header class="nav" id="nav">
+    <a class="logo" href="#top" aria-label="Home">amdp<i>®</i></a>
+    <nav class="links" id="links">
+      <a href="#about">About me</a>
+      <a href="#services">What I do</a>
+      <a href="#works">Works</a>
+      <a href="#contact">Get in touch</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="links">Menu</button>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="flags" id="flags"></div>
+      <h1 class="hero-title" id="heroTitle"></h1>
+      <p class="hero-meta"><span id="clock"></span> · Quezon City, PH</p>
+    </section>
+
+    <!-- STATEMENT -->
+    <section class="statement cells" id="about">
+      <p class="statement-text reveal" id="statement"></p>
+      <div class="about-grid">
+        <figure class="about-photo reveal"><img src="assets/ayeesha-2027.webp" alt="Ayeesha Mae Panotolan" loading="lazy" /></figure>
+        <div class="about-body">
+          <p class="eyebrow reveal">Experience</p>
+          <ul class="roles" id="roles"></ul>
+          <div class="facts" id="facts"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services" id="services"></section>
+
+    <!-- WORKS -->
+    <section class="works cells" id="works">
+      <p class="eyebrow center reveal">Selected works</p>
+      <div class="work-list" id="workList"></div>
+    </section>
+
+    <!-- REELS -->
+    <section class="reels" id="reels">
+      <div class="reels-head">
+        <h2 class="sec-title reveal">Video &amp; Reels</h2>
+        <div class="chips" id="chips"></div>
+      </div>
+      <div class="reel-strip" id="reelStrip"></div>
+    </section>
+  </main>
+
+  <!-- FOOTER / CONTACT -->
+  <footer class="footer cells" id="contact">
+    <div class="say">
+      <p class="say-hi">Say hi,</p>
+      <a class="say-mail" id="mail" href="#"></a>
+      <a class="say-phone" id="phone" href="#"></a>
+    </div>
+    <div class="mark-game">
+      <div class="mark-copy">
+        <h3>Leave with a mark</h3>
+        <p>Slash across the folded sheet. Every cut repeats eight times when it opens.</p>
+        <div class="mark-btns"><button id="unfold" class="btn solid">Unfold</button><button id="cutForMe" class="btn">Cut for me</button></div>
+      </div>
+      <canvas id="paper" width="560" height="560" aria-label="Paper cutting game"></canvas>
+    </div>
+    <div class="foot-socials" id="socials"></div>
+    <div class="wordmark" id="wordmark"></div>
+    <p class="legal">© <span id="year"></span> Ayeesha Mae Panotolan · Quezon City, Philippines</p>
+  </footer>
+
+  <!-- PROJECT PANEL -->
+  <div class="panel" id="panel" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="panel-inner" id="panelInner"></div>
+  </div>
+
+  <script src="js/data.js?v=1"></script>
+  <script src="js/site.js?v=1"></script>
+  <script src="js/app.js?v=1"></script>
+</body>
+</html>
